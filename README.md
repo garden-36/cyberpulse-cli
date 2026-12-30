@@ -11,22 +11,8 @@
       <img src="https://shields.io" alt="Download PS1" />
     </a>
   </p>
-
-  <!-- Status Badges -->
-  <p>
-    <a href="https://github.com/garden-36/cyberpulse-cli/releases/">
-      <img src="https://shields.io" alt="Release" />
-    </a>
-    <img src="https://shields.io" alt="VirusTotal Clean" />
-    <a href="./LICENSE">
-      <img src="https://shields.io" alt="License" />
-    </a>
-  </p>
-
   <br />
 
-  <!-- Live Terminal Demo Preview -->
-  <img src="https://demolab.com" alt="CyberPulse Terminal Demo" />
 </div>
 
 ---
